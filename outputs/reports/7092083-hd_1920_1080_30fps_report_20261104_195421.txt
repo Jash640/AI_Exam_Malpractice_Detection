@@ -1,0 +1,43 @@
+=======================================================
+       AI EXAMINATION MONITORING REPORT
+=======================================================
+
+Video: 7092083-hd_1920_1080_30fps.mp4
+Generated: 2026-11-04T19:54:21
+Risk Score: 20.6 / 100
+Risk Level: Low
+Total Incidents: 1
+
+-------------------------------------------------------
+BEHAVIOR BREAKDOWN
+-------------------------------------------------------
+mobile_use: 20.6 points
+
+-------------------------------------------------------
+DETECTED INCIDENTS
+-------------------------------------------------------
+
+Incident 1
+Behavior: mobile_use
+Start: 0.0 seconds
+End: 7.67 seconds
+Duration: 7.67 seconds
+Detections: 402
+Average Confidence: 0.542
+
+-------------------------------------------------------
+RECOMMENDATIONS
+-------------------------------------------------------
+- No strong behavior pattern was detected. Continue normal monitoring.
+- Review segments flagged for possible mobile phone use.
+
+-------------------------------------------------------
+IMPORTANT NOTE
+-------------------------------------------------------
+This score indicates detected behavior patterns for human review. It does not establish examination malpractice.
+
+This report is intended to assist human review.
+Automated detections must not be treated as proof
+of examination malpractice.
+
+=======================================================

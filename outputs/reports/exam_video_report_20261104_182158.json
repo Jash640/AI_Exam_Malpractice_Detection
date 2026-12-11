@@ -1,0 +1,62 @@
+{
+    "generated_at": "2026-11-04T18:21:58",
+    "video_name": "exam_video.mp4",
+    "risk_score": 33.72,
+    "risk_level": "Medium",
+    "total_incidents": 5,
+    "video_duration": 15.6,
+    "behavior_breakdown": {
+        "side_watching": 15.39,
+        "hand_move": 6.47,
+        "mobile_use": 11.85
+    },
+    "incidents": [
+        {
+            "behavior": "side_watching",
+            "start_time": 0.0,
+            "end_time": 1.68,
+            "duration": 1.68,
+            "detections": 42,
+            "average_confidence": 0.494
+        },
+        {
+            "behavior": "hand_move",
+            "start_time": 0.0,
+            "end_time": 2.44,
+            "duration": 2.44,
+            "detections": 70,
+            "average_confidence": 0.406
+        },
+        {
+            "behavior": "mobile_use",
+            "start_time": 2.52,
+            "end_time": 4.92,
+            "duration": 2.4,
+            "detections": 39,
+            "average_confidence": 0.534
+        },
+        {
+            "behavior": "side_watching",
+            "start_time": 4.64,
+            "end_time": 15.56,
+            "duration": 10.92,
+            "detections": 197,
+            "average_confidence": 0.35
+        },
+        {
+            "behavior": "hand_move",
+            "start_time": 5.6,
+            "end_time": 13.0,
+            "duration": 7.4,
+            "detections": 149,
+            "average_confidence": 0.409
+        }
+    ],
+    "recommendations": [
+        "Review the flagged video segments before making any decision.",
+        "Review segments flagged for possible mobile phone use.",
+        "Review repeated side-watching detections.",
+        "Review hand-movement detections to determine their context."
+    ],
+    "interpretation": "This score indicates detected behavior patterns for human review. It does not establish examination malpractice."
+}

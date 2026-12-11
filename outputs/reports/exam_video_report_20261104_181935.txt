@@ -1,0 +1,42 @@
+=======================================================
+       AI EXAMINATION MONITORING REPORT
+=======================================================
+
+Video: exam_video
+Generated: 2026-11-04T18:19:35
+Risk Score: 35.5 / 100
+Risk Level: Medium
+Total Incidents: 1
+
+-------------------------------------------------------
+BEHAVIOR BREAKDOWN
+-------------------------------------------------------
+mobile_use: 35.5 points
+
+-------------------------------------------------------
+DETECTED INCIDENTS
+-------------------------------------------------------
+
+Incident 1
+Behavior: mobile_use
+Start: 4.2 seconds
+End: 7.5 seconds
+Duration: 3.3 seconds
+Detections: 30
+Average Confidence: 0.82
+
+-------------------------------------------------------
+RECOMMENDATIONS
+-------------------------------------------------------
+- Review the flagged video segments.
+
+-------------------------------------------------------
+IMPORTANT NOTE
+-------------------------------------------------------
+This is a screening indicator, not proof of malpractice.
+
+This report is intended to assist human review.
+Automated detections must not be treated as proof
+of examination malpractice.
+
+=======================================================

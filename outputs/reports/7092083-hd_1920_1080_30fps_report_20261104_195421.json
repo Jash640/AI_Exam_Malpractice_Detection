@@ -1,0 +1,26 @@
+{
+    "generated_at": "2026-11-04T19:54:21",
+    "video_name": "7092083-hd_1920_1080_30fps.mp4",
+    "risk_score": 20.6,
+    "risk_level": "Low",
+    "total_incidents": 1,
+    "video_duration": 7.71,
+    "behavior_breakdown": {
+        "mobile_use": 20.6
+    },
+    "incidents": [
+        {
+            "behavior": "mobile_use",
+            "start_time": 0.0,
+            "end_time": 7.67,
+            "duration": 7.67,
+            "detections": 402,
+            "average_confidence": 0.542
+        }
+    ],
+    "recommendations": [
+        "No strong behavior pattern was detected. Continue normal monitoring.",
+        "Review segments flagged for possible mobile phone use."
+    ],
+    "interpretation": "This score indicates detected behavior patterns for human review. It does not establish examination malpractice."
+}

@@ -1,0 +1,25 @@
+{
+    "generated_at": "2026-11-04T18:19:35",
+    "video_name": "exam_video",
+    "risk_score": 35.5,
+    "risk_level": "Medium",
+    "total_incidents": 1,
+    "video_duration": 20,
+    "behavior_breakdown": {
+        "mobile_use": 35.5
+    },
+    "incidents": [
+        {
+            "behavior": "mobile_use",
+            "start_time": 4.2,
+            "end_time": 7.5,
+            "duration": 3.3,
+            "detections": 30,
+            "average_confidence": 0.82
+        }
+    ],
+    "recommendations": [
+        "Review the flagged video segments."
+    ],
+    "interpretation": "This is a screening indicator, not proof of malpractice."
+}

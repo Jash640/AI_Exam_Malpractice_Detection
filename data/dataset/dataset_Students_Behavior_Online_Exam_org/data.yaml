@@ -1,0 +1,6 @@
+train: path_for_dataset/train/images
+val: path_for_dataset/images
+test: path_for_dataset/test/images
+
+nc: 5
+names: ['eye_movement','hand_move','mobile_use','side_watching','mouth_open']

@@ -1,0 +1,79 @@
+=======================================================
+       AI EXAMINATION MONITORING REPORT
+=======================================================
+
+Video: exam_video.mp4
+Generated: 2026-11-04T18:21:58
+Risk Score: 33.72 / 100
+Risk Level: Medium
+Total Incidents: 5
+
+-------------------------------------------------------
+BEHAVIOR BREAKDOWN
+-------------------------------------------------------
+side_watching: 15.39 points
+hand_move: 6.47 points
+mobile_use: 11.85 points
+
+-------------------------------------------------------
+DETECTED INCIDENTS
+-------------------------------------------------------
+
+Incident 1
+Behavior: side_watching
+Start: 0.0 seconds
+End: 1.68 seconds
+Duration: 1.68 seconds
+Detections: 42
+Average Confidence: 0.494
+
+Incident 2
+Behavior: hand_move
+Start: 0.0 seconds
+End: 2.44 seconds
+Duration: 2.44 seconds
+Detections: 70
+Average Confidence: 0.406
+
+Incident 3
+Behavior: mobile_use
+Start: 2.52 seconds
+End: 4.92 seconds
+Duration: 2.4 seconds
+Detections: 39
+Average Confidence: 0.534
+
+Incident 4
+Behavior: side_watching
+Start: 4.64 seconds
+End: 15.56 seconds
+Duration: 10.92 seconds
+Detections: 197
+Average Confidence: 0.35
+
+Incident 5
+Behavior: hand_move
+Start: 5.6 seconds
+End: 13.0 seconds
+Duration: 7.4 seconds
+Detections: 149
+Average Confidence: 0.409
+
+-------------------------------------------------------
+RECOMMENDATIONS
+-------------------------------------------------------
+- Review the flagged video segments before making any decision.
+- Review segments flagged for possible mobile phone use.
+- Review repeated side-watching detections.
+- Review hand-movement detections to determine their context.
+
+-------------------------------------------------------
+IMPORTANT NOTE
+-------------------------------------------------------
+This score indicates detected behavior patterns for human review. It does not establish examination malpractice.
+
+This report is intended to assist human review.
+Automated detections must not be treated as proof
+of examination malpractice.
+
+=======================================================

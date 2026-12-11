@@ -1,0 +1,13 @@
+path: /Users/jashwanth/AI_Exam_Malpractice_Detection/data/dataset/dataset_Students_Behavior_Online_Exam_org
+
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 5
+names:
+  0: eye_movement
+  1: hand_move
+  2: mobile_use
+  3: side_watching
+  4: mouth_open

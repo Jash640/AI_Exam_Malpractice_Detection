@@ -1,0 +1,56 @@
+{
+    "generated_at": "2026-11-05T12:44:39",
+    "video_name": "Movie on 04-11-26 at 7.55 PM.mov",
+    "risk_score": 79.26,
+    "risk_level": "High",
+    "total_incidents": 4,
+    "video_duration": 10.97,
+    "behavior_breakdown": {
+        "hand_move": 17.65,
+        "side_watching": 13.69,
+        "mobile_use": 42.92
+    },
+    "combination_bonus": 5,
+    "incidents": [
+        {
+            "behavior": "hand_move",
+            "start_time": 0.0,
+            "end_time": 10.94,
+            "duration": 10.94,
+            "detections": 294,
+            "average_confidence": 0.612
+        },
+        {
+            "behavior": "side_watching",
+            "start_time": 0.83,
+            "end_time": 0.87,
+            "duration": 0.04,
+            "detections": 2,
+            "average_confidence": 0.287
+        },
+        {
+            "behavior": "side_watching",
+            "start_time": 3.1,
+            "end_time": 4.07,
+            "duration": 0.97,
+            "detections": 5,
+            "average_confidence": 0.281
+        },
+        {
+            "behavior": "mobile_use",
+            "start_time": 4.47,
+            "end_time": 9.8,
+            "duration": 5.33,
+            "detections": 142,
+            "average_confidence": 0.599
+        }
+    ],
+    "recommendations": [
+        "Review flagged video segments before making a decision.",
+        "Review detected mobile-use segments.",
+        "Review repeated side-watching behavior.",
+        "Review hand movements in context.",
+        "Multiple behavior indicators occurred in the same video. Review their overlapping timestamps."
+    ],
+    "interpretation": "The risk score is a heuristic screening indicator based on detected behavior, confidence, video coverage and behavior combinations. It is not a probability of cheating or proof of examination malpractice. Human review is required."
+}

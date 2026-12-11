@@ -1,0 +1,72 @@
+=======================================================
+       AI EXAMINATION MONITORING REPORT
+=======================================================
+
+Video: Movie on 04-11-26 at 7.55 PM.mov
+Generated: 2026-11-05T13:17:05
+Risk Score: 79.26 / 100
+Risk Level: High
+Total Incidents: 4
+
+-------------------------------------------------------
+BEHAVIOR BREAKDOWN
+-------------------------------------------------------
+hand_move: 17.65 points
+side_watching: 13.69 points
+mobile_use: 42.92 points
+
+-------------------------------------------------------
+DETECTED INCIDENTS
+-------------------------------------------------------
+
+Incident 1
+Behavior: hand_move
+Start: 0.0 seconds
+End: 10.94 seconds
+Duration: 10.94 seconds
+Detections: 294
+Average Confidence: 0.612
+
+Incident 2
+Behavior: side_watching
+Start: 0.83 seconds
+End: 0.87 seconds
+Duration: 0.04 seconds
+Detections: 2
+Average Confidence: 0.287
+
+Incident 3
+Behavior: side_watching
+Start: 3.1 seconds
+End: 4.07 seconds
+Duration: 0.97 seconds
+Detections: 5
+Average Confidence: 0.281
+
+Incident 4
+Behavior: mobile_use
+Start: 4.47 seconds
+End: 9.8 seconds
+Duration: 5.33 seconds
+Detections: 142
+Average Confidence: 0.599
+
+-------------------------------------------------------
+RECOMMENDATIONS
+-------------------------------------------------------
+- Review flagged video segments before making a decision.
+- Review detected mobile-use segments.
+- Review repeated side-watching behavior.
+- Review hand movements in context.
+- Multiple behavior indicators occurred in the same video. Review their overlapping timestamps.
+
+-------------------------------------------------------
+IMPORTANT NOTE
+-------------------------------------------------------
+The risk score is a heuristic screening indicator based on detected behavior, confidence, video coverage and behavior combinations. It is not a probability of cheating or proof of examination malpractice. Human review is required.
+
+This report is intended to assist human review.
+Automated detections must not be treated as proof
+of examination malpractice.
+
+=======================================================
